@@ -115,6 +115,7 @@ Only free, working, maintained resources. Paid services appear only where their 
 - [COT Explanatory Notes](https://www.cftc.gov/MarketReports/CommitmentsofTraders/ExplanatoryNotes/index.htm) - The CFTC's definitions of every field in the Commitments of Traders report.
 - [Babypips School of Pipsology](https://www.babypips.com/learn/forex) - A free, beginner-friendly course on forex from the ground up.
 - [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading#readme) - The notebooks of Stefan Jansen's book, from data sourcing to backtesting.
+- [Technical Analysis. Only the Essentials](https://ricforex.com/en/learn.html) - A free 71-page PDF guide for beginners, from reading a chart to trends, levels, chart and candlestick patterns, moving averages and indicators, in English and Russian; written by the team behind a copy trading service.
 - [How to Trade Interest Rate Decisions](https://interestratedecision.com/how-to-trade-interest-rate-decisions/?via=awesome) - A guide built on measured price reactions to central bank decisions, the ones that went against the first move included (by the maintainers of this list).
 - [COT Report Guide](https://forexiapro.com/cot-report/?via=awesome) - How to read the Commitments of Traders report for currencies (by the maintainers of this list).
 - [Forex Sessions Guide](https://forexiapro.com/forex-sessions/?via=awesome) - When the Asian, London and New York sessions open and how activity changes between them (by the maintainers of this list).
